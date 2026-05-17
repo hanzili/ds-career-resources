@@ -10,7 +10,7 @@ Data science can seem like an intimidating field to get into. I know this first 
 With this by your side, you should have more than enough material at your disposal the next time you’re prepping for a big interview or suring up fundamental concepts. Being updated and improved on constantly.
 
 ### [Data Science and Software Engineering Intern Roles](https://github.com/conordewey3/DS-Career-Resources/blob/master/Internship-Roles.md)
-This list is a compilation of over 200+ undergraduate intern roles from Summer 2018 that were explicitly centered around data science and software engineering. You can use this as a jumping off point for your next job search.
+This list is a compilation of over 200+ undergraduate intern roles from Summer 2018 that were explicitly centered around data science and software engineering. You can use this as a jumping off point for your next job search. The list also includes a current Canada-specific tracker for data/ML internships, co-ops, new-grad, junior, and entry-level roles.
 
 ### [Compilation of Advice for New and Aspiring Data Scientists](https://www.conordewey.com/blog/compilation-of-advice-for-new-and-aspiring-data-scientists/)
 This post was designed to make it a little easier for aspiring data scientists to find all of the excellent advice out there from experts in the field. The majority of the ideas are condensed from 6 posts that I found especially helpful.
